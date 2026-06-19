@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kitchen Utensils</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      background: linear-gradient(135deg, #fdfbfb 0%, #ebedee 100%);
+      color: #2d2d2d;
+      min-height: 100vh;
+      padding: 2rem;
+    }
+    header {
+      text-align: center;
+      margin-bottom: 2.5rem;
+    }
+    header h1 {
+      font-size: 2.5rem;
+      margin-bottom: .5rem;
+    }
+    header p { color: #777; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+      gap: 1.25rem;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+    .card {
+      background: #fff;
+      border-radius: 16px;
+      padding: 1.5rem 1rem;
+      text-align: center;
+      box-shadow: 0 4px 14px rgba(0,0,0,.06);
+      transition: transform .2s ease, box-shadow .2s ease;
+      cursor: default;
+    }
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 24px rgba(0,0,0,.12);
+    }
+    .emoji { font-size: 3rem; display: block; margin-bottom: .6rem; }
+    .name { font-weight: 600; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>🍴 Kitchen Utensils</h1>
+    <p>A handy collection of everyday kitchen tools</p>
+  </header>
+
+  <main class="grid">
+    <div class="card"><span class="emoji">🔪</span><span class="name">Knife</span></div>
+    <div class="card"><span class="emoji">🍴</span><span class="name">Fork & Knife</span></div>
+    <div class="card"><span class="emoji">🥄</span><span class="name">Spoon</span></div>
+    <div class="card"><span class="emoji">🥢</span><span class="name">Chopsticks</span></div>
+    <div class="card"><span class="emoji">🍳</span><span class="name">Frying Pan</span></div>
+    <div class="card"><span class="emoji">🥘</span><span class="name">Shallow Pan</span></div>
+    <div class="card"><span class="emoji">🫕</span><span class="name">Pot / Fondue</span></div>
+    <div class="card"><span class="emoji">🧂</span><span class="name">Salt Shaker</span></div>
+    <div class="card"><span class="emoji">⚖️</span><span class="name">Scale</span></div>
+    <div class="card"><span class="emoji">🧈</span><span class="name">Butter Dish</span></div>
+    <div class="card"><span class="emoji">🥣</span><span class="name">Mixing Bowl</span></div>
+    <div class="card"><span class="emoji">🍽️</span><span class="name">Plate</span></div>
+    <div class="card"><span class="emoji">🫙</span><span class="name">Jar</span></div>
+    <div class="card"><span class="emoji">🧇</span><span class="name">Waffle Iron</span></div>
+    <div class="card"><span class="emoji">⏲️</span><span class="name">Timer</span></div>
+    <div class="card"><span class="emoji">🔥</span><span class="name">Stove</span></div>
+  </main>
+</body>
+</html>
